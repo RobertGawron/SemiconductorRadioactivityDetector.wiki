@@ -1,3 +1,5 @@
+More info can be found on my personal blog: https://robertgawron.blogspot.com/2019/02/semiconductor-radioactivity-detector.html
+
 ![inside view](https://1.bp.blogspot.com/-EO2gV0Q9u6s/XGmJ3J8WpZI/AAAAAAAAHDs/wz4BCKlh-8wXDaY-TCUxhzERMUs4gMZ7gCLcBGAs/s1600/IMG_3252.JPG)
 
 ![outisde view](https://4.bp.blogspot.com/-0PxcG0VOdGo/XGmJW9UGzeI/AAAAAAAAHDg/OcqtB35KuRgG6DDfCshdejYMrY_dLfPkwCLcBGAs/s1600/IMG_3247.JPG)
