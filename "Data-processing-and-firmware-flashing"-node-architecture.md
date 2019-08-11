@@ -1,0 +1,1 @@
+![architecture of the component](https://raw.githubusercontent.com/RobertGawron/SemiconductorRadioactivityDetector/master/Documentation/Diagrams/HostArchitecture-1.png)
